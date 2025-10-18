@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RD'𝙺𝚒𝚝𝚊𝚗𝚊→ᰔᩚ | FF Girls 💖</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      background: linear-gradient(180deg, #ffb6da, #ffe6f2, #fff);
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff80bf;
+      padding: 25px 10px;
+      border-radius: 0 0 35px 35px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8em;
+      color: white;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1em;
+      color: #fffafc;
+    }
+
+    section {
+      margin: 30px auto;
+      max-width: 550px;
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+    }
+
+    h2 {
+      color: #ff4da6;
+      margin-bottom: 15px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      font-size: 0.9em;
+      color: #777;
+    }
+
+    @media (max-width: 480px) {
+      header h1 { font-size: 1.4em; }
+      iframe { height: 520px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>💖 RD'𝙺𝚒𝚝𝚊𝚗𝚊→ᰔᩚ 💖</h1>
+    <p>Comparte tu historia de Free Fire y sé parte de FF Girls 🎮✨</p>
+  </header>
+
+  <section>
+    <h2>💌 Cuéntame tu historia 💌</h2>
+    <iframe src="https://docs.google.com/forms/d/e/12k9qooFnq3mo3wM30FoEqju52iV4U3zEoIBCoZAEpDo/viewform?embedded=true">Cargando…</iframe>
+  </section>
+
+  <footer>
+    💖 Creado con amor por <b>FF Girls</b>
+  </footer>
+
+</body>
+</html>
