@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>RD'Kitana → Historias FF Girls</title>
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg1:#07010a;
+  --bg2:#15031a;
+  --accent:#ff4da6;
+  --accent2:#ff88c6;
+  --white-opaque: rgba(255,255,255,0.95);
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background: linear-gradient(180deg,var(--bg1),var(--bg2));
+  color:var(--white-opaque);
+  text-align:center;
+  padding:30px 16px 60px;
+}
+
+.wrap{
+  max-width:820px;
+  margin:0 auto;
+}
+
+.avatar{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  background:url("https://i.ibb.co/5X6tGHJK/imagen.png") center/cover no-repeat;
+  margin:0 auto;
+  box-shadow:0 8px 30px rgba(255,77,166,0.3);
+}
+
+.btn-action{
+  margin:20px auto;
+  background:linear-gradient(90deg,#ff4da6,#ff88c6);
+  color:white;
+  padding:12px 22px;
+  border-radius:40px;
+  font-weight:600;
+  border:none;
+  cursor:pointer;
+}
+
+.form-header{
+  display:none;
+  margin-top:20px;
+}
+
+.form-frame{
+  display:none;
+  margin-top:20px;
+}
+
+.form-frame iframe{
+  width:100%;
+  height:820px;
+  border:0;
+  border-radius:16px;
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<div class="avatar"></div>
+
+<button class="btn-action" id="openBtn">
+💬 Cuéntame tu historia
+</button>
+
+<div id="form-header" class="form-header">
+<h2>💖 Comparte tu historia 🎮💖</h2>
+<p>Esta página es para que las chicas jugadoras de Free Fire cuenten sus experiencias.</p>
+</div>
+
+<!-- ✅ FORMULARIO CORRECTO AÑADIDO -->
+<div id="form-area" class="form-frame">
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSe95896qxAZD16AE_n3Iy87526Cd8q3U-aQKX4jh6_fx9c0GQ/viewform?embedded=true"
+title="Formulario"></iframe>
+</div>
+
+<footer style="margin-top:30px;">
+💕 Creado con amor por FF Girls
+</footer>
+
+</div>
+
+<script>
+const openBtn = document.getElementById('openBtn');
+const header = document.getElementById('form-header');
+const formArea = document.getElementById('form-area');
+
+openBtn.addEventListener('click', () => {
+  const visible = formArea.style.display === 'block';
+  if(!visible){
+    header.style.display = 'block';
+    formArea.style.display = 'block';
+  } else {
+    header.style.display = 'none';
+    formArea.style.display = 'none';
+  }
+});
+</script>
+
+</body>
+</html
